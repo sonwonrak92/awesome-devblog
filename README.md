@@ -885,3 +885,7 @@
 | Name | Blog | Description | Social |
 |---|---|---|---|
 | Steve Park | https://brunch.co.kr/@stevepark | 미국 취업 성공기 | [![](icons/rss-icon.png)](https://brunch.co.kr/rss/@@Aex) |
+
+## 실무 유틸리티
+
+- [SAP 구매계약 입력 샘플 생성기](tools/README.md): 구매 요청 JSON을 SAP ME31K 입력 가이드로 변환
