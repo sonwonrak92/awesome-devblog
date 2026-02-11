@@ -1,0 +1,36 @@
+{
+  "company_code": "1000",
+  "purchasing_org": "P100",
+  "purchasing_group": "A01",
+  "vendor": "300045",
+  "contract_type": "MK",
+  "validity_start": "2026-01-01",
+  "validity_end": "2026-12-31",
+  "payment_terms": "NT30",
+  "incoterms": "DAP",
+  "header_text": "연간 소모성 자재 단가계약",
+  "items": [
+    {
+      "material_code": "MAT-1001",
+      "description": "라벨 프린터 리본",
+      "quantity": 1200,
+      "unit": "EA",
+      "net_price": 5.5,
+      "currency": "USD",
+      "plant": "1100",
+      "storage_location": "0001",
+      "tax_code": "V1"
+    },
+    {
+      "material_code": "MAT-2100",
+      "description": "포장용 안전 테이프",
+      "quantity": 900,
+      "unit": "EA",
+      "net_price": 2.2,
+      "currency": "USD",
+      "plant": "1100",
+      "storage_location": "0001",
+      "tax_code": "V1"
+    }
+  ]
+}
